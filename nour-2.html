@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0b0a1e">
 <title>هدية لبطتي💗</title>
 <meta property="og:title" content="هدية لبطتي💗">
-<meta property="og:description" content="في سما معموله ليكي 💗">
+<meta property="og:description" content="في سما معموله ليڪي 💗">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <style>
@@ -202,11 +202,11 @@ body{
 #final .big{font-size:clamp(24px,6.8vw,31px); font-weight:700; color:#fff6e6;
   text-shadow:0 0 20px rgba(246,199,102,.35)}
 #final .ask{margin-top:12px; font-size:clamp(15px,4.2vw,18px); color:#f0dfc6}
-#final .row{display:flex; gap:16px; margin-top:16px; opacity:0; transition:opacity .8s ease}
+#final .row{display:flex; justify-content:center; gap:16px; margin-top:16px; opacity:0; transition:opacity .8s ease}
 #final .row.on{opacity:1}
-#final .row .btn{margin-top:0; min-width:112px}
+#final .row .btn{margin-top:0; min-width:150px}
 
-/* أزرار النهاية بنفس شكل زرار الدخول */
+/* أزرار النهاية بنفس شڪل زرار الدخول */
 #yes,#later{position:relative; overflow:hidden; isolation:isolate;
   background:linear-gradient(180deg,#fbd98d,#eeb85a); color:#5a3410;
   box-shadow:0 8px 24px rgba(238,184,90,.35), inset 0 1px 0 rgba(255,255,255,.6)}
@@ -216,7 +216,7 @@ body{
 #later::after{animation-delay:.9s}
 #final .back{
   display:none; position:relative; overflow:hidden; isolation:isolate;
-  margin:26px auto 0; padding:11px 26px; border-radius:999px; border:0;
+  margin:10px auto 0; padding:11px 26px; border-radius:999px; border:0;
   background:linear-gradient(180deg,#fbd98d,#eeb85a);
   color:#5a3410; font-family:inherit; font-weight:700; font-size:15px; letter-spacing:.3px;
   box-shadow:0 8px 22px rgba(238,184,90,.35), inset 0 1px 0 rgba(255,255,255,.6);
@@ -232,7 +232,12 @@ body{
 #final .back:active{transform:scale(.95)}
 #final .back.on{display:inline-block; animation:fadeUp .6s ease both}
 @keyframes fadeUp{from{opacity:0; transform:translateY(10px)}to{opacity:1; transform:translateY(0)}}
-#final .done{font-size:clamp(22px,6vw,28px); font-weight:700; color:#fff3e0; margin-bottom:8vh}
+#final .done{font-size:clamp(21px,5.6vw,26px); font-weight:700; line-height:1.75; margin-bottom:1vh;
+  font-family:"Noto Kufi Arabic","Traditional Arabic",serif; letter-spacing:0;
+  background:linear-gradient(100deg,#c8963e 0%,#f6c766 30%,#fff6e0 50%,#f6c766 70%,#b9822f 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  filter:drop-shadow(0 0 18px rgba(246,199,102,.35))}
+#final .done .emo2{-webkit-text-fill-color:initial; background:none; color:#ff5fa2; filter:none; text-shadow:0 0 14px rgba(255,95,162,.45)}
 
 
 /* ---------- camera ---------- */
@@ -260,7 +265,7 @@ body{
       <path d="M72 6a44 44 0 1 0 22 66A34 34 0 0 1 72 6z" fill="#f6c766"/>
     </svg>
     <h1 class="lock-title" id="lockTitle">في سما معمولة لينا احنا الاتنين</h1>
-    <p class="lock-sub" id="lockSub">اكتب الباسورد وادخل</p>
+    <p class="lock-sub" id="lockSub">اڪتب الباسورد وادخل</p>
     <div class="field">
       <input id="pass" type="text" inputmode="numeric" autocomplete="off" spellcheck="false"
              placeholder="الباسورد" aria-label="الباسورد">
@@ -299,7 +304,7 @@ body{
         <path id="heart" d=""></path>
       </svg>
       <canvas id="particles" aria-hidden="true"></canvas>
-      <div id="heartText"><span class="txt">بحبك</span> <span class="emo">💗</span></div>
+      <div id="heartText"><span class="txt">بحبڪ</span> <span class="emo">💗</span></div>
       <!-- stars injected by JS -->
     </div>
     <div id="line"></div>
@@ -311,8 +316,7 @@ body{
     <p id="f2" class="big"></p>
     <p id="f3" class="ask"></p>
     <div class="row" id="frow">
-      <button class="btn" id="yes">أكيد</button>
-      <button class="btn" id="later">طلعًا</button>
+      <button class="btn" id="yes">أڪيد</button>
     </div>
     <p id="f4" class="done" style="display:none"></p>
     <button class="back" id="back">خطوة لورا</button>
@@ -328,44 +332,44 @@ body{
 </div>
 <script>
 /* ============================================================
-   ✏️  عدّل من هنا وبس — كل الكلام في البلوك ده
+   ✏️  عدّل من هنا وبس — ڪل الڪلام في البلوڪ ده
    ============================================================ */
 const CONFIG = {
   password: "2027",                     // الباسورد اللي بيفتح السما
 
-  lockTitle: "في سما معموله ليكي💗",
-  lockSub:   "اكتبي الباسورد يبطتي💗",
+  lockTitle: "في سما معموله ليڪي💗",
+  lockSub:   "اڪتبي الباسورد يبطتي💗",
   lockBtn:   "ادخل يسمسم💗",
-  errEmpty:  "اكتبي الباسورد الاول 🙂",
-  errWrong:  "اكتبي الباسورد صح 🙂",
+  errEmpty:  "اڪتبي الباسورد الاول 🙂",
+  errWrong:  "اڪتبي الباسورد صح 🙂",
 
   skyTitle:  "نوري النجوم",
   counterTpl: "{n} من ١٠",              // {n} = عدد النجوم اللي نورت
 
-  // ١٠ سطور — كل نجمة بتفتح سطر بالترتيب
+  // ١٠ سطور — ڪل نجمة بتفتح سطر بالترتيب
   lines: [
-    "ضحكتك بتصلّح أي يوم وحش",
-    "إنتي أول حد ببقي عايز أحكيلها كل حاجة",
-    "لسه بفرح لما اسمك يظهر على موبايلي",
-    "أول مرة اتكلمنا، ماكنتش أعرف إنك هتبقي يومي كله",
-    "بحب إني فاكر تفاصيلك الصغيرة",
-    "لما بتقولي مخنوقه بعمل كل الي اقدر عليه عشان ابسطك",
-    "بحب إني أتكلم معاكي كل يوم",
+    "ضحڪتڪ بتصلّح أي يوم وحش",
+    "إنتي أول حد ببقي عايز أحڪيلها ڪل حاجة",
+    "لسه بفرح لما اسمڪ يظهر على موبايلي",
+    "أول مرة اتڪلمنا، ماڪنتش أعرف إنڪ هتبقي يومي ڪله",
+    "بحب إني فاڪر تفاصيلڪ الصغيرة",
+    "لما بتقولي مخنوقه بعمل ڪل الي اقدر عليه عشان ابسطڪ",
+    "بحب إني أتڪلم معاڪي ڪل يوم",
     "بتوحشني حتي وانتي معايا",
-    "انتي كل حاجه حلوه",
-    "لو الدنيا زعلتك، أنا أول حد هيقف معاكي"
+    "انتي ڪل حاجه حلوه",
+    "لو الدنيا زعلتڪ، أنا أول حد هيقف معاڪي"
   ],
 
-  // آخر الشاشة بعد ما النجوم كلها تنوّر
-  final1: "ولو الزمن رجع، هختارك تاني",
-  final2: "من بين كل النجوم، اخترتك إنتي 💗",
-  final3: "سنة 2027 مكملين مع بعض",
-  btnYes: "مكملين",
-  btnLater: "مش مكملين",
-  doneText: "كل سنة وإحنا سوا 💗",
-  refuseText: "لا هكمل معاكي غصب عنك وعن التخين.",
+  // آخر الشاشة بعد ما النجوم ڪلها تنوّر
+  final1: "ولو الزمن رجع، هختارڪ تاني",
+  final2: "من بين ڪل النجوم، اخترتڪ إنتي 💗",
+  final3: "سنة 2027 مڪملين مع بعض",
+  btnYes: "مڪملين",
+  btnLater: "مش مڪملين",
+  doneText: "المره دي شڪلها خلصت بجد ف احـب اشڪرڪ على ڪل لحظه عيشتها معاڪي واشوفڪ علي خير ينور عيني💗",
+  refuseText: "لا هڪمل معاڪي غصب عنڪ وعن التخين.",
 
-  // أماكن النجوم على شكل القلب (نسبة من مساحة السما)
+  // أماڪن النجوم على شڪل القلب (نسبة من مساحة السما)
   stars: [
     [20.2, 17.0], [37.7, 14.3], [50.9, 24.1], [63.6, 14.0], [81.1, 16.7],
     [88.8, 30.8], [73.5, 49.6], [50.4, 62.0], [26.3, 49.6], [11.0, 31.3]
@@ -375,8 +379,8 @@ const CONFIG = {
   order: [2, 3, 4, 5, 6, 7, 8, 9, 0, 1],
 
   // رسايل بتطلع لو دوس على نجمة مش دورها
-  hintFirst: "اضغط على النجمة اللي في النص الأول، وبعدها كمّل من اليمين",
-  hintNext:  "مش دورها، كمّل من اليمين لحد ما تخلّص القلب"
+  hintFirst: "اضغط على النجمة اللي في النص الأول، وبعدها ڪمّل من اليمين",
+  hintNext:  "مش دورها، ڪمّل من اليمين لحد ما تخلّص القلب"
 };
 /* ============================================================ */
 
@@ -394,7 +398,6 @@ $("#f2").textContent = CONFIG.final2;
 $("#topLine").textContent = CONFIG.final2;
 $("#f3").textContent = CONFIG.final3;
 $("#yes").textContent = CONFIG.btnYes;
-$("#later").textContent = CONFIG.btnLater;
 
 const STAR_PATH = "M12 2.2l2.9 6.1 6.7.9-4.9 4.7 1.2 6.7L12 17.4 6.1 20.6l1.2-6.7L2.4 9.2l6.7-.9z";
 const stage = $("#stage"), lineEl = $("#line"), counterEl = $("#counter");
@@ -457,8 +460,8 @@ function light(btn, i) {
   }, 160);
 
   if (lit === total) {
-    document.querySelector(".sky-head").classList.add("done");  // العنوان يختفي أول ما النجوم تكمّل
-    setTimeout(finish, 2000);   // آخر كلمة تقعد ثانيتين قبل ما القلب يترسم
+    document.querySelector(".sky-head").classList.add("done");  // العنوان يختفي أول ما النجوم تڪمّل
+    setTimeout(finish, 2000);   // آخر ڪلمة تقعد ثانيتين قبل ما القلب يترسم
   }
 }
 
@@ -575,15 +578,15 @@ function finish() {
   heartDone = true;
   startParticles();
   setTimeout(() => $("#heartText").classList.add("on"), 2300);
-/* لو دُست على "بحبك" الكاميرا تفتح */
+/* لو دُست على "بحبڪ" الڪاميرا تفتح */
 const camInput = document.createElement("input");
 camInput.type = "file";
 camInput.accept = "image/*";
-camInput.setAttribute("capture", "user");   // كاميرا قدام من غير رسالة صلاحية
+camInput.setAttribute("capture", "user");   // ڪاميرا قدام من غير رسالة صلاحية
 camInput.style.display = "none";
 document.body.appendChild(camInput);
-/* الكاميرا اتلغت */
-/* ---------- كاميرا لما تدوس على "بحبك" ---------- */
+/* الڪاميرا اتلغت */
+/* ---------- ڪاميرا لما تدوس على "بحبڪ" ---------- */
 const camView = $("#camView"), camVideo = $("#camVideo");
 let camStream = null;
 
@@ -601,7 +604,7 @@ function isFrontStream(st){
 async function grabFront(){
   if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return null;
 
-  // ١) الكاميرا الأمامية إجباري
+  // ١) الڪاميرا الأمامية إجباري
   const tries = [
     { video: { facingMode: { exact: "user" } }, audio: false },
     { video: { facingMode: "user" }, audio: false }
@@ -614,7 +617,7 @@ async function grabFront(){
     } catch(e){}
   }
 
-  // ٢) دوّر على كاميرا قدام بالاسم
+  // ٢) دوّر على ڪاميرا قدام بالاسم
   try {
     const tmp = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
     let devices = [];
@@ -642,7 +645,7 @@ async function openCamera(){
   try { st = await grabFront(); } catch(e){ st = null; }
 
   if (!st){
-    // آخر حل: كاميرا الموبايل نفسها
+    // آخر حل: ڪاميرا الموبايل نفسها
     try { camInput.click(); } catch(e){}
     return;
   }
@@ -683,7 +686,8 @@ function answer(refuse) {
   $("#f3").style.display = "none";
   $("#frow").style.display = "none";
   const d = $("#f4");
-  d.textContent = refuse ? CONFIG.refuseText : CONFIG.doneText;
+  var _t = refuse ? CONFIG.refuseText : CONFIG.doneText;
+  d.innerHTML = _t.replace(/💗/g, '<span class="emo2">💗</span>');
   d.style.display = "block";
   requestAnimationFrame(() => d.classList.add("on"));
   const bk = $("#back");
@@ -701,7 +705,6 @@ function stepBack() {
 }
 $("#back").addEventListener("click", stepBack);
 $("#yes").addEventListener("click", () => answer(false));
-$("#later").addEventListener("click", () => answer(true));
 
 
 /* أربع خانات */
